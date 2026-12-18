@@ -1,0 +1,16 @@
+:root{--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--paper:#f8fafc;--brand:linear-gradient(90deg,#1877F2,#833AB4,#C13584);--accent:#833AB4}
+@media (prefers-color-scheme:dark){:root{--ink:#e2e8f0;--muted:#94a3b8;--line:#1e293b;--paper:#0f172a}body{background:#0b1020}}
+*{box-sizing:border-box}body{margin:0;font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--accent)}a:hover{text-decoration-thickness:2px}
+header.top{border-bottom:1px solid var(--line)}header.top .in,footer .in,main{max-width:760px;margin:0 auto;padding:0 20px}
+header.top .in{display:flex;align-items:center;gap:12px;height:64px}header.top a.home{display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;font-weight:800}
+header.top img{width:30px;height:30px}nav.top{margin-left:auto;display:flex;gap:16px;font-size:14px}nav.top a{color:var(--muted);text-decoration:none}nav.top a[aria-current]{color:var(--ink);font-weight:700}
+@media (max-width:640px){nav.top{display:none}}
+main{padding-top:36px;padding-bottom:56px}h1{font-size:clamp(30px,5vw,42px);line-height:1.12;margin:.2em 0 .4em;letter-spacing:-.02em}
+h2{font-size:24px;margin:1.8em 0 .5em;letter-spacing:-.01em}h3{font-size:19px;margin:1.4em 0 .4em}
+.lede{font-size:19px;color:var(--muted)}.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--brand);-webkit-background-clip:text;color:transparent}
+.box{border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:16px 20px;margin:24px 0}.box p:first-child{margin-top:0}.box p:last-child{margin-bottom:0}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:16px 0}th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:24px 0}.cards a{display:block;border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:inherit}.cards a:hover{border-color:var(--accent)}.cards strong{display:block;margin-bottom:4px}.cards span{font-size:14px;color:var(--muted)}
+ol.check li,ul.check li{margin:.45em 0}.meta{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--muted)}footer .in{padding-top:24px;padding-bottom:40px}
